@@ -15,9 +15,11 @@ the printable interfaces between subsystems, and validated the load-bearing prin
 
 ## The rover
 
-The challenge asks for a rover driven only through a first-person camera, because the operator
-can't see the arena, that excavates material and delivers it. The scoring rewards building the
-vehicle by additive manufacturing.
+The challenge asks for a rover that fits in a 30.48 cm cube and, in 5 minutes on a 2.43 m sand
+course, digs up rocks and metal pieces and drops them in a central container. The operator drives
+only through a first-person camera, from a booth with no view of the course. The whole score is
+multiplied by the fraction of non-exempt parts that are 3D-printed, so every part that isn't
+printed lowers it.
 
 - **Mobility:** six-wheel rocker-bogie, with TPU tyres on printed rims.
 - **Excavation:** a belly-type scoop on a carriage that a NEMA17 lifts along a Tr8 lead screw,
@@ -143,8 +145,9 @@ printed part.
 
 ## Manufacturing plan
 
-Each part has a defined process, material, infill, orientation and DfAM criterion. Some
-examples:
+Each part has a defined process, material, infill, orientation and DfAM criterion. All the
+printed parts together come to about 162 h of printing and 1.7 kg of filament, estimated from the
+CAD volumes because print times weren't logged. Some examples:
 
 | Part | Material | Orientation | DfAM criterion |
 |---|---|---|---|
